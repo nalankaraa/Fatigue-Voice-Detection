@@ -1,0 +1,24 @@
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.env
+.DS_Store
+
+# Dataset
+/data/raw/fatigue/*
+/data/raw/non_fatigue/*
+!/data/raw/fatigue/.gitkeep
+!/data/raw/non_fatigue/.gitkeep
+
+# Model outputs
+/models/*
+!/models/.gitkeep
+/outputs/figures/*
+/outputs/metrics/*
+/outputs/logs/*
+!/outputs/figures/.gitkeep
+!/outputs/metrics/.gitkeep
+!/outputs/logs/.gitkeep
