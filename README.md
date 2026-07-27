@@ -159,7 +159,7 @@ The model is evaluated using:
 Clone the repository
 
 ```bash
-git clone https://github.com/USERNAME/Fatigue-Voice-Detection.git
+git clone https://github.com/nalankaraa/Fatigue-Voice-Detection.git
 ```
 
 Move into the project
